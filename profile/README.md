@@ -1,6 +1,6 @@
 # Motif Platforms
 
-**AI + Data = Better Decisions.** An AI consultancy that works from strategy to production.
+**AI + Data = Better Decisions.** An AI consultancy that works from strategy to implementation.
 
 We help organizations move AI from slideware to working systems: strategy, transformation management and growth,
 backed by engineers who build and evaluate the systems themselves.

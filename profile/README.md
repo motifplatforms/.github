@@ -36,6 +36,7 @@ Client engagements and internal tooling stay private by design. The open repos a
 of the patterns we use.
 
 ### Working with us
+- **Two ways to start:** [a 4-week agent operations setup or a 3-week evaluation sprint](https://www.motifplatforms.com/agents?utm_source=github&utm_medium=profile&utm_campaign=org)
 - **Book a call:** [30 minutes with the founder](https://calendly.com/daljeet-saran?utm_source=github&utm_medium=profile&utm_campaign=org)
 - **Case studies:** [all client impact](https://www.motifplatforms.com/clientimpact?utm_source=github&utm_medium=profile&utm_campaign=org), including an [AI model evaluation framework](https://www.motifplatforms.com/clientimpact#ai-model-evaluation-framework) and [model refinement for a frontier AI lab](https://www.motifplatforms.com/clientimpact#frontier-ai-lab-model-refinement)
 - **Email:** [dsaran@motifplatforms.com](mailto:dsaran@motifplatforms.com?subject=Found%20Motif%20on%20GitHub)

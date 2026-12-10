@@ -23,6 +23,7 @@ Read how it works, failures included: [Agents that do real work](https://www.mot
 | [**mosaic-benchmarks**](https://github.com/motifplatforms/mosaic-benchmarks) | Headline results from Mosaic, our benchmark of agents on real business deliverables |
 | [**agents-that-do-real-work**](https://github.com/motifplatforms/agents-that-do-real-work) | Templates for running agents in production: instruction contract, handoff request, run receipt, check layers, autonomy ladder |
 | [**teaching-machines-to-do-real-work**](https://github.com/motifplatforms/teaching-machines-to-do-real-work) | Checklists for exercise design, grader audits and expert review in agent post-training |
+| [**motif-skills**](https://github.com/motifplatforms/motif-skills) | The consulting skills we run on, for Claude and ChatGPT: writing, QA and grading, due diligence, valuation, modeling, GTM and strategy |
 | [**motif-company-360view**](https://github.com/motifplatforms/motif-company-360view) | Skills for 360-degree company research, in Claude and ChatGPT versions |
 
 ### What we build

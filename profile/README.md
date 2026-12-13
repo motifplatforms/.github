@@ -22,6 +22,8 @@ Read how it works, failures included: [Agents that do real work](https://www.mot
 | [**aspera-grader-kit**](https://github.com/motifplatforms/aspera-grader-kit) | Grade the Word, PowerPoint and Excel files AI agents produce: inspectors, explainable checks, a JSON rubric and a worked example |
 | [**mosaic-benchmarks**](https://github.com/motifplatforms/mosaic-benchmarks) | Headline results from Mosaic, our benchmark of agents on real business deliverables |
 | [**agents-that-do-real-work**](https://github.com/motifplatforms/agents-that-do-real-work) | Templates for running agents in production: instruction contract, handoff request, run receipt, check layers, autonomy ladder |
+| [**agent-ops-kit**](https://github.com/motifplatforms/agent-ops-kit) | How we run about 20 scheduled agent jobs: a shared daily status record, an evening coverage audit, a decision request format and cloud task lessons |
+| [**frontier-labs-map**](https://github.com/motifplatforms/frontier-labs-map) | How we track hiring at AI labs from 248 public job boards every morning: pipeline, counting rules and 14 lessons |
 | [**teaching-machines-to-do-real-work**](https://github.com/motifplatforms/teaching-machines-to-do-real-work) | Checklists for exercise design, grader audits and expert review in agent post-training |
 | [**motif-skills**](https://github.com/motifplatforms/motif-skills) | The consulting skills we run on, for Claude and ChatGPT: writing, QA and grading, due diligence, valuation, modeling, GTM and strategy |
 | [**motif-company-360view**](https://github.com/motifplatforms/motif-company-360view) | Skills for 360-degree company research, in Claude and ChatGPT versions |
